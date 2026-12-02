@@ -1,0 +1,54 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Información sobre el producto</title>
+</head>
+<body>
+  <h3>Información sobre el producto</h3>
+  <form>
+    <fieldset>
+      <legend>Datos básicos</legend>
+
+      <label for="nombre">Nombre</label><br>
+      <input type="text" id="nombre" name="nombre"><br><br>
+
+      <label for="descripcion">Descripción</label><br>
+      <textarea id="descripcion" name="descripcion" cols="40" rows="5"></textarea>
+      <br><br>
+      
+      <label for="foto">Foto</label>
+      <input type="file" id="foto" name="foto">
+      <br><br>
+      <input type="checkbox" id="contador" name="contador">Añadir contador de visitas
+       </fieldset>
+    <br>
+    <fieldset>
+      <legend>Datos económicos</legend>
+      <label for="precio">Precio</label>
+      <input type="text" id="precio" name="precio" size="5"> €
+      <label for="impuestos">Impuestos</label>
+      <select id="impuestos" name="impuestos">
+        <option value=" Valor 1">4%
+        <option value=" Valor 1">7%
+        <option value=" Valor 1">16%
+        <option value=" Valor 1">26%
+      </select>
+
+      <br><br>
+
+      <label>Promoción</label>
+      <br>
+      <input type="radio" id="ninguno" name="promocion" > Ninguno
+      <br>
+      <input type="radio" id="transporte" name="promocion"> Transaporte Gratuito
+      <br>
+      <input type="radio" id="descuento" name="promocion"> Descuento 5%
+
+    </fieldset>
+  </form>
+</body>
+</html>
+
+   
